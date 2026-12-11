@@ -1,0 +1,39 @@
+\begin{theindex}
+
+  \item {cipher\_error}, \hyperpage{7}
+    \subitem {cipher\_error}, \hyperpage{8}
+  \item {convert}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {decrypt}
+    \subitem {modAlphaCipher}, \hyperpage{10}
+
+  \indexspace
+
+  \item {encrypt}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+
+  \indexspace
+
+  \item {getValidCipherText}
+    \subitem {modAlphaCipher}, \hyperpage{11}
+  \item {getValidKey}
+    \subitem {modAlphaCipher}, \hyperpage{12}
+  \item {getValidOpenText}
+    \subitem {modAlphaCipher}, \hyperpage{12}
+
+  \indexspace
+
+  \item {modAlphaCipher}, \hyperpage{8}
+    \subitem {convert}, \hyperpage{10}
+    \subitem {decrypt}, \hyperpage{10}
+    \subitem {encrypt}, \hyperpage{11}
+    \subitem {getValidCipherText}, \hyperpage{11}
+    \subitem {getValidKey}, \hyperpage{12}
+    \subitem {getValidOpenText}, \hyperpage{12}
+    \subitem {modAlphaCipher}, \hyperpage{9}
+  \item {modAlphaCipher.h}, \hyperpage{13}
+
+\end{theindex}

@@ -1,0 +1,44 @@
+\doxysection{mod\+Alpha\+Cipher.\+h}
+\hypertarget{modAlphaCipher_8h_source}{}\label{modAlphaCipher_8h_source}\mbox{\hyperlink{modAlphaCipher_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <stdexcept>}\ \textcolor{comment}{//\ Для\ std::invalid\_argument}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcipher__error}{cipher\_error}}\ :\ \textcolor{keyword}{public}\ std::invalid\_argument\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classcipher__error_aac662e216a84bfeb873303c7b88d029e}{cipher\_error}}(\textcolor{keyword}{const}\ std::string\&\ what\_arg)\ :\ std::invalid\_argument(what\_arg)\ \{\}}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classcipher__error_a18cf27d9c2cd2538d3cb8f17e9a55f3e}{cipher\_error}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ what\_arg)\ :\ std::invalid\_argument(what\_arg)\ \{\}}
+\DoxyCodeLine{00032\ \};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00039\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classmodAlphaCipher}{modAlphaCipher}}\ \{}
+\DoxyCodeLine{00040\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00041\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodAlphaCipher_ab7e0c7d3c87f4c8b7435d84f31c6cb62}{numAlpha}}\ =\ L\textcolor{stringliteral}{"{}АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ"{}};\ }
+\DoxyCodeLine{00042\ \ \ \ \ std::map<wchar\_t,\ int>\ \mbox{\hyperlink{classmodAlphaCipher_a3801c25e18c3cc1f70d84b725d79ff95}{alphaNum}};\ }
+\DoxyCodeLine{00043\ \ \ \ \ std::vector<int>\ \mbox{\hyperlink{classmodAlphaCipher_aaddfb3bc0a3806b17e94c56fea5bad87}{key}};\ }
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00051\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodAlphaCipher_a8ee239f614b69deeacd9039072f11d3e}{getValidKey}}(\textcolor{keyword}{const}\ std::wstring\&\ s)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00059\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodAlphaCipher_afcbcf7f66c5ee5ea4822d6cbf65c0b92}{getValidOpenText}}(\textcolor{keyword}{const}\ std::wstring\&\ s)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00067\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodAlphaCipher_a3187a5dd07278cd01ee5d9e03df151e7}{getValidCipherText}}(\textcolor{keyword}{const}\ std::wstring\&\ s)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00074\ \ \ \ \ std::vector<int>\ \mbox{\hyperlink{classmodAlphaCipher_ade0df0897f4f2ddc009715e8d0a89f12}{convert}}(\textcolor{keyword}{const}\ std::wstring\&\ s)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00081\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodAlphaCipher_ade0df0897f4f2ddc009715e8d0a89f12}{convert}}(\textcolor{keyword}{const}\ std::vector<int>\&\ v)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00084\ \ \ \ \ \mbox{\hyperlink{classmodAlphaCipher_a4f0a86c20f5d836f66cb1e640d875e6b}{modAlphaCipher}}()\ =\ \textcolor{keyword}{delete};\ }
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00091\ \ \ \ \ \mbox{\hyperlink{classmodAlphaCipher_a4f0a86c20f5d836f66cb1e640d875e6b}{modAlphaCipher}}(\textcolor{keyword}{const}\ std::wstring\&\ skey);}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00099\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodAlphaCipher_a5edc499881373a275a3cd14f0cab6c19}{encrypt}}(\textcolor{keyword}{const}\ std::wstring\&\ open\_text);}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00107\ \ \ \ \ std::wstring\ \mbox{\hyperlink{classmodAlphaCipher_a941eab79d9ec1a8de4e1f9cf2a80ff35}{decrypt}}(\textcolor{keyword}{const}\ std::wstring\&\ cipher\_text);}
+\DoxyCodeLine{00108\ \};}
+
+\end{DoxyCode}
